@@ -1639,7 +1639,7 @@ html, body {
   background: linear-gradient(180deg, #fff 0 9%, #ff97cb 9% 93%, #ffe94d 93% 100%);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
+  justify-content: center;
   align-items: center;
   padding: 52px 14px 10px;
 }
