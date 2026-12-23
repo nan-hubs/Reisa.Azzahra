@@ -712,12 +712,14 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // Navigasi Swipe di HP
   let touchStartX = 0;
+  let touchFromTaskbar = false;
   document.addEventListener("touchstart", (e) => {
+    touchFromTaskbar = Boolean(e.target.closest("#taskbar"));
     touchStartX = e.changedTouches[0].screenX;
   }, { passive: true });
 
   document.addEventListener("touchend", (e) => {
-    if (lightbox.classList.contains("open")) return;
+    if (touchFromTaskbar || lightbox.classList.contains("open")) return;
     const diff = e.changedTouches[0].screenX - touchStartX;
     if (Math.abs(diff) > 65) {
       if (diff < 0) goToSlide(currentSlide + 1);
