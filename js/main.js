@@ -464,7 +464,11 @@ document.addEventListener("DOMContentLoaded", () => {
   PORTFOLIO_DATA.achievements.forEach((item, index) => {
     const li = document.createElement("li");
     li.style.setProperty("--i", index);
-    li.textContent = item;
+    const title = document.createElement("strong");
+    const description = document.createElement("span");
+    title.textContent = item.title;
+    description.textContent = item.desc;
+    li.append(title, description);
     li.addEventListener("mouseenter", () => audioEngine.playSFX("hover"));
     achList.appendChild(li);
   });

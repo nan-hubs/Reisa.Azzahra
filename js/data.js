@@ -124,16 +124,50 @@ const PORTFOLIO_DATA = {
   },
 
   achievements: [
-    "Juara 2 – Desain Poster FLS3N tingkat SMA/MA se-Kota Banjar.",
-    "Juara 3 – Lomba Desain Grafis Tingkat SMA Wilayah 13 Nawasenatilas.",
-    "Juara 1 – Poster Frame OSIS Banjar.",
-    "Juara Favorit – Lomba Poster XTENTION UGM Nasional.",
-    "Peserta Terpilih – Video Konten Literasi Kota Banjar.",
-    "Juara 2 – Lomba Mini Vlog RSU Banjar Patroman.",
-    "Juara 1 – Konten Kreator, Pentas PAI Tingkat SMA Kota Banjar.",
-    "Juara 2 – Lomba Konten Kreator Kota Banjar (Bank Indonesia).",
-    "Juara 2 Mata Lomba Sosiologi, FISEMA Institut Pertanian Bogor (IPB) Nasional.",
-    "Juara Harapan 3 – Bidang Geografi, Banjar Science Olympiade 2025."
+    {
+      title: "Juara 1 — Komik FLS3N tingkat SMA/MA se-Kota Banjar",
+      desc: "Apresiasi untuk karya komik yang memadukan cerita dan kreativitas visual."
+    },
+    {
+      title: "Juara 2 — Desain Poster FLS3N tingkat SMA/MA se-Kota Banjar",
+      desc: "Mengolah ide menjadi desain poster yang menarik dan mudah dipahami."
+    },
+    {
+      title: "Juara 3 — Lomba Desain Grafis tingkat SMA Wilayah 13 Nawasenatilas",
+      desc: "Berkompetisi di tingkat wilayah melalui karya desain grafis."
+    },
+    {
+      title: "Juara 1 — Poster Frame OSIS Banjar",
+      desc: "Karya poster mendapat apresiasi tertinggi dalam ajang OSIS Banjar."
+    },
+    {
+      title: "Juara Favorit — Lomba Poster XTENTION UGM tingkat nasional",
+      desc: "Menjadi pilihan favorit melalui karya poster di kompetisi nasional."
+    },
+    {
+      title: "Peserta Terpilih — Video Konten Literasi Kota Banjar",
+      desc: "Video literasi terpilih untuk mewakili kreativitas konten Kota Banjar."
+    },
+    {
+      title: "Juara 2 — Lomba Mini Vlog RSU Banjar Patroman",
+      desc: "Merangkai ide dan cerita menjadi mini vlog yang berkesan."
+    },
+    {
+      title: "Juara 1 — Konten Kreator Pentas PAI tingkat SMA Kota Banjar",
+      desc: "Meraih posisi pertama lewat karya konten kreatif di Pentas PAI."
+    },
+    {
+      title: "Juara 2 — Lomba Konten Kreator Kota Banjar (Bank Indonesia)",
+      desc: "Mengembangkan gagasan menjadi konten kreatif dalam kompetisi Kota Banjar."
+    },
+    {
+      title: "Juara 2 Mata Lomba Sosiologi — FISEMA Institut Pertanian Bogor (IPB) tingkat nasional",
+      desc: "Menguji pemahaman sosiologi dalam kompetisi tingkat nasional."
+    },
+    {
+      title: "Juara Harapan 3 — Bidang Geografi, Banjar Science Olympiade 2025",
+      desc: "Mencapai prestasi di bidang geografi pada ajang sains tahun 2025."
+    }
   ],
 
   posters: [
